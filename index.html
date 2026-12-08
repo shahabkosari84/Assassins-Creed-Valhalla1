@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d12">
+  <meta name="description" content="سفری به جهان تاریک و باشکوه Assassin's Creed Valhalla؛ افسانه ایوور، وایکینگ‌ها و سرزمین‌های شمال.">
+  <title>VALHALLA — افسانه ایوور | DinoWeb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress" id="progress"></div>
+
+  <div class="intro" id="intro">
+    <div class="intro-content">
+      <button class="intro-emblem" id="enterSite" aria-label="ورود به والهالا">
+        <img src="valhalla-emblem.png" alt="نشان والهالا">
+      </button>
+      <p class="intro-kicker">THE LEGEND AWAKENS</p>
+      <h1>به والهالا خوش آمدی</h1>
+      <span>برای ورود، نشان را لمس کن</span>
+      <div class="intro-line"></div>
+    </div>
+    <div class="intro-runes">ᚠ　ᚢ　ᚦ　ᚨ　ᚱ　ᚲ　ᚷ　ᚹ</div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="صفحه اصلی">
+      <img src="valhalla-emblem.png" alt="">
+      <span>DINO<span class="brand-accent">WEB</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو"><i></i><i></i></button>
+    <nav class="nav" id="nav">
+      <a href="#home">آغاز افسانه</a>
+      <a href="#story">داستان</a>
+      <a href="#eivor">ایوور</a>
+      <a href="#world">جهان والهالا</a>
+      <a href="#gallery">نگارخانه</a>
+    </nav>
+    <a class="nav-cta" href="#story">ورود به قلمرو <span>↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-vignette"></div>
+      <div class="hero-rune rune-one">ᚦ</div><div class="hero-rune rune-two">ᛟ</div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> AN EPIC VIKING SAGA <span></span></p>
+        <h1><span>ASSASSIN'S CREED</span><strong>VALHALLA</strong></h1>
+        <p class="hero-fa">افسانه‌ای که با خون و آتش نوشته شد؛<br>سرنوشتی که تنها یک جنگجو می‌تواند تغییرش دهد.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#story">کشف افسانه <b>↙</b></a>
+          <button class="button button-ghost" id="openTrailer">تماشای قاب‌ها <b>◈</b></button>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>۹TH CENTURY · NORWAY / ENGLAND</span>
+        <span class="scroll-hint">برای ادامه اسکرول کن <b>↓</b></span>
+        <span>ᚠ ᚢ ᚦ ᚨ ᚱ</span>
+      </div>
+      <div class="hero-side">THE FATE OF THE NORTH</div>
+    </section>
+
+    <section class="quote-strip">
+      <span class="quote-mark">“</span>
+      <p>ما سرنوشت خود را نمی‌پذیریم؛ <em>آن را می‌سازیم.</em></p>
+      <span class="quote-line"></span>
+    </section>
+
+    <section class="story section-pad" id="story">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">01 / THE SAGA</span><h2>آغاز یک <em>حماسه</em></h2></div>
+        <p>از سرمای بی‌رحم نروژ تا سرزمین‌های سبز انگلستان؛<br>راهی طولانی برای ساختن خانه‌ای تازه.</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-image reveal">
+          <img src="eivor-banner.webp" alt="ایوور در چشم‌انداز والهالا">
+          <span class="image-stamp">THE NORTH REMEMBERS</span>
+          <span class="image-number">01 — 04</span>
+        </div>
+        <div class="story-copy reveal">
+          <span class="vertical-label">A VIKING'S DESTINY</span>
+          <div class="gold-rule"></div>
+          <h3>سرنوشت،<br>در انتظار <em>نمی‌ماند.</em></h3>
+          <p>در جهانی که پادشاهان برای قدرت می‌جنگند و افسانه‌ها در سایه واقعیت نفس می‌کشند، ایوور رهبری قبیله‌اش را بر عهده می‌گیرد. مقصد، انگلستان است؛ سرزمینی ناشناخته که می‌تواند خانه‌ای تازه یا گوری برای رویاهایشان باشد.</p>
+          <p>پیمان‌ها بسته می‌شوند، دشمنی‌ها شکل می‌گیرند و هر انتخاب، ردّی در تاریخ بر جای می‌گذارد.</p>
+          <a class="text-link" href="#eivor">با ایوور آشنا شو <span>←</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="eivor-section" id="eivor">
+      <div class="eivor-bg"></div>
+      <div class="eivor-content reveal">
+        <span class="eyebrow">02 / THE WOLF-KISSED</span>
+        <h2>ایوور،<br><em>زاده‌ی طوفان</em></h2>
+        <p>جنگجو، رهبر وایکینگ و سازنده‌ی سرنوشت خویش. ایوور میان وفاداری به خاندان، عطش افتخار و رازهایی فراتر از جهان انسان‌ها قدم می‌زند.</p>
+        <div class="stats">
+          <div><b>ᚠ</b><strong>WARRIOR</strong><small>جنگجوی شمال</small></div>
+          <div><b>ᛟ</b><strong>LEADER</strong><small>رهبر قبیله</small></div>
+          <div><b>ᚦ</b><strong>LEGEND</strong><small>افسانه‌ی زنده</small></div>
+        </div>
+      </div>
+      <div class="eivor-portrait"><img src="eivor-poster.webp" alt="تصویر ایوور"></div>
+      <div class="eivor-caption">EIVOR VARINSDOTTIR <span>—</span> THE WOLF-KISSED</div>
+    </section>
+
+    <section class="world section-pad" id="world">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">03 / BEYOND THE HORIZON</span><h2>جهانی برای <em>تسخیر</em></h2></div>
+        <p>سرزمین‌های دوردست، آبدره‌های یخ‌زده،<br>قلعه‌های سنگی و نبردهایی که در یاد می‌مانند.</p>
+      </div>
+      <div class="world-cards">
+        <article class="world-card reveal">
+          <img src="norway.webp" alt="چشم‌انداز برفی نروژ">
+          <div class="card-shade"></div><span class="card-index">01</span>
+          <div class="card-info"><small>THE LAND OF ORIGINS</small><h3>نروژ</h3><p>خانه‌ی کوهستان‌ها و آبدره‌های یخ‌زده</p></div>
+          <span class="card-arrow">↙</span>
+        </article>
+        <article class="world-card reveal">
+          <img src="fjord.webp" alt="آبدره وایکینگ‌ها">
+          <div class="card-shade"></div><span class="card-index">02</span>
+          <div class="card-info"><small>THE CALL OF THE SEA</small><h3>آبدره‌ها</h3><p>جایی که دریا، راهی به سوی ناشناخته است</p></div>
+          <span class="card-arrow">↙</span>
+        </article>
+        <article class="world-card reveal">
+          <img src="eivor-clan.webp" alt="ایوور و همراهانش">
+          <div class="card-shade"></div><span class="card-index">03</span>
+          <div class="card-info"><small>A NEW KINGDOM</small><h3>انگلستان</h3><p>سرزمینی برای پیمان، قدرت و بقا</p></div>
+          <span class="card-arrow">↙</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="battle-section">
+      <div class="battle-image"><img src="battlefield.webp" alt="نبرد وایکینگ‌ها"></div>
+      <div class="battle-overlay"></div>
+      <div class="battle-copy reveal">
+        <span class="eyebrow">04 / HONOR IN BATTLE</span>
+        <h2>نامت را<br>در <em>افسانه‌ها</em> حک کن</h2>
+        <p>در والهالا، هر نبرد بخشی از داستان توست. شجاعت، اتحاد و اراده، میراثی می‌سازند که از مرز زمان عبور می‌کند.</p>
+        <a class="button button-gold" href="#gallery">دیدن لحظه‌های حماسی <b>↙</b></a>
+      </div>
+      <div class="battle-mark">ᛉ</div>
+    </section>
+
+    <section class="gallery section-pad" id="gallery">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">05 / VISUAL CHRONICLES</span><h2>خاطرات <em>نبرد</em></h2></div>
+        <p>لحظه‌هایی از جهان ایوور؛<br>هر تصویر، پنجره‌ای به یک افسانه.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item tall reveal" data-image="eivor-poster.webp" aria-label="نمایش تصویر ایوور"><img src="eivor-poster.webp" alt="ایوور با دو تبر"><span>THE WOLF-KISSED</span></button>
+        <button class="gallery-item reveal" data-image="snow-duel.webp" aria-label="نمایش نبرد در برف"><img src="snow-duel.webp" alt="رویارویی در برف"><span>THE LAST STAND</span></button>
+        <button class="gallery-item reveal" data-image="battlefield.webp" aria-label="نمایش میدان نبرد"><img src="battlefield.webp" alt="میدان نبرد"><span>FIRE & FURY</span></button>
+        <button class="gallery-item wide reveal" data-image="eivor-clan.webp" aria-label="نمایش ایوور و قبیله"><img src="eivor-clan.webp" alt="ایوور و قبیله‌اش"><span>UNITED BY BLOOD</span></button>
+      </div>
+    </section>
+
+    <section class="final-call">
+      <img src="valhalla-emblem.png" alt="" class="final-emblem">
+      <span class="eyebrow">YOUR SAGA. YOUR LEGACY.</span>
+      <h2>والهالا <em>فرا می‌خواند</em></h2>
+      <p>افسانه‌ی تو از همین‌جا آغاز می‌شود.</p>
+      <a href="#home" class="button button-gold">بازگشت به آغاز <b>↑</b></a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="footer-brand">DINO<span>WEB</span></a>
+    <p>@کلیه حقوق این سایت متعلق به تیم برنامه نویسی DinoWeb می‌باشد.</p>
+    <span class="footer-runes">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ</span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="closeLightbox" aria-label="بستن">×</button>
+    <img id="lightboxImage" src="" alt="تصویر بزرگ‌شده">
+    <span class="lightbox-caption">VALHALLA — VISUAL CHRONICLES</span>
+  </div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
